@@ -1,0 +1,471 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a3a5f"/><path d="M0 0L100 100M100 0L0 100" stroke="%232c5282" stroke-width="1"/></svg>');
+    background-size: cover;
+    position: relative;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: #1a3a5f;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    color: #1a3a5f;
+    background-color: white;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+    padding: 4rem 0;
+}
+
+.hero .left {
+    flex: 1;
+    padding-right: 3rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #1a3a5f;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero img {
+    flex: 1;
+    max-width: 50%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #1a3a5f;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #1a3a5f;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #555;
+}
+
+/* Content Sections */
+.content {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2.5rem;
+}
+
+.section-title {
+    color: #1a3a5f;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e6e6e6;
+}
+
+.content h1, .content h2 {
+    color: #1a3a5f;
+    margin-bottom: 1rem;
+}
+
+.content p {
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+.content ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.content li {
+    margin-bottom: 0.5rem;
+    color: #444;
+}
+
+/* Table Styles */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+}
+
+.info-table th, .info-table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.info-table th {
+    background-color: #f5f9ff;
+    color: #1a3a5f;
+    font-weight: 600;
+    width: 20%;
+}
+
+.info-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.gallery img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Links */
+a {
+    color: #1a3a5f;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #2c5282;
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background-color: #1a3a5f;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    
+    .nav-links {
+        margin-top: 1rem;
+    }
+    
+    .nav-links li {
+        margin: 0 0.5rem;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero .left {
+        padding-right: 0;
+        margin-bottom: 2rem;
+    }
+    
+    .hero img {
+        max-width: 100%;
+    }
+    
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .content {
+        padding: 1.5rem;
+    }
+    
+    .info-table th, .info-table td {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+2. index.html (Home Page)
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEARABLE BIOSENSORS — MEME</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MEME WEARABLE BIOSENSORS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main class="hero container">
+    <div class="left">
+       <h1>Wearable Biosensors</h1>
+       <p>The future of personalized health monitoring is here. Our cutting-edge biosensors provide real-time health data for proactive wellness management.</p>
+      <div class="card-grid">
+        <div class="card"><h3>MOTTO</h3><p>The future of personalized health monitoring</p></div>
+        <div class="card"><h3>VISION</h3><p>Revolutionizing healthcare through continuous monitoring</p></div>
+        <div class="card"><h3>MISSION</h3><p>Making advanced health tracking accessible to everyone</p></div>
+      </div>
+    </div>
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'><rect width='400' height='300' fill='%23f0f8ff' rx='10'/><rect x='100' y='50' width='200' height='120' fill='%231a3a5f' rx='5'/><circle cx='150' cy='110' r='15' fill='%234a90e2'/><circle cx='250' cy='110' r='15' fill='%234a90e2'/><rect x='130' y='180' width='140' height='15' fill='%231a3a5f' rx='3'/><rect x='130' y='200' width='140' height='15' fill='%231a3a5f' rx='3'/><rect x='130' y='220' width='140' height='15' fill='%231a3a5f' rx='3'/></svg>" alt="Wearable sensor image">
+  </main>
+
+  <section class="container">
+    <div class="content">
+     <h2 class="section-title">Why WEARABLE BIOSENSORS?</h2>
+      <p>Wearable biosensors are not just a minor upgrade to existing tools. They are a foundational technology that enables a new, data-driven understanding of human health, empowering individuals and clinicians to move from fixing sickness to optimizing wellness.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 MEME WEARABLE BIOSENSORS</p>
+    <p style="margin-top: 10px; font-size: 0.9rem;">Innovating Health Monitoring Technology</p>
+  </footer>
+</body>
+</html>
+
+
+3. about.html (About Page)
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Wearable Biosensors</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MEME WEARABLE BIOSENSORS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main class="container" style="margin-top:30px;">
+    <div class="content">
+      <h2 class="section-title">Background & History</h2>
+      <h1>THE MEME PROJECT IS BUILT UPON THE CONVERGENCE OF THREE KEY AREAS:</h1>
+
+      <ul>
+        <li>A societal need for personalized, proactive health monitoring.</li>
+        <li>A technological opportunity presented by wearable biosensors.</li>
+        <li>A specific engineering challenge in biofluid handling that can be addressed by microfluidics.</li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2 class="section-title">Significance</h2>
+      <h2>The significance of MEME Wearable Biosensors lies in its potential to:</h2>
+      <ul>
+        <li>Empower Individuals: Give people real-time insights into their body's chemistry.</li>
+        <li>Advance Preventive Medicine: Enable early detection of health issues.</li>
+        <li>Improve Disease Management: Provide better tools for patients with chronic conditions.</li>
+        <li>Push Technological Boundaries: Contribute to the field of lab-on-a-chip and point-of-care diagnostics.</li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2 class="section-title">BENEFITS</h2>
+      <ul>
+        <li>Health tracking</li>
+        <li>Helps to manage chronic diseases</li>
+        <li>Personalized fitness insights</li>
+        <li>Encourage preventive care</li>
+      </ul>
+      <div class="gallery" style="margin-top:14px;">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23f0f8ff' rx='5'/><rect x='50' y='30' width='200' height='140' fill='%231a3a5f' rx='3'/><circle cx='100' y='100' r='8' fill='%234a90e2'/><circle cx='150' y='100' r='8' fill='%234a90e2'/><circle cx='200' y='100' r='8' fill='%234a90e2'/></svg>" alt="Wearable sensor image">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23f0f8ff' rx='5'/><rect x='80' y='50' width='140' height='100' fill='%231a3a5f' rx='3'/><rect x='100' y='70' width='100' height='10' fill='%234a90e2' rx='2'/><rect x='100' y='85' width='100' height='10' fill='%234a90e2' rx='2'/><rect x='100' y='100' width='100' height='10' fill='%234a90e2' rx='2'/><rect x='100' y='115' width='100' height='10' fill='%234a90e2' rx='2'/></svg>" alt="Wearable sensor image">
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 MEME — Wearable Biosensors</p>
+    <p style="margin-top: 10px; font-size: 0.9rem;">Innovating Health Monitoring Technology</p>
+  </footer>
+</body>
+</html>
+
+
+4. contact.html (Contact Page)
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — WEARABLE BIOSENSORS MEME</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MEME WEARABLE BIOSENSORS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main class="container" style="margin-top:28px;">
+    <div class="content">
+      <h2 class="section-title">Get in Touch</h2>
+      <p><strong>MEME WEARABLE BIOSENSORS</strong>
+      <br>
+      Masvingo General Hospital<br>
+      P.O. Box 387, MASVINGO, Zimbabwe</p>
+      <p><strong>Phone:</strong> +263 242 303211 / 041268<br>
+      <strong>Email:</strong> meme@biosensor.co.ac.zw</p>
+    </div>
+
+    <div class="content">
+      <h2 class="section-title">Key Contacts</h2>
+      <p>Contact any of the below personnel:</p>
+      <table class="info-table">
+        <tbody>
+          <tr>
+            <th>DOCTOR</th>
+            <td>Dr. MELIE MASHIE — email: mememashie@biosensor.ac.zw — +263 713 674 847</td>
+          </tr>
+          <tr>
+            <th>ENGINEER</th>
+            <td>JUJUE HWEDE — email: jujue@biosensor.ac.zw — +263 787 920 788</td>
+          </tr>
+          <tr>
+            <th>PHYSIOLOGIST</th>
+            <td>SAGE — email: sage@biosensor.ac.zw — +263 778 243 657</td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="text-align: center; margin-top: 20px;">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'><circle cx='75' cy='75' r='70' fill='%231a3a5f'/><text x='75' y='85' font-family='Arial' font-size='20' fill='white' text-anchor='middle'>MEME</text></svg>" alt="MEME Logo" style="width:20%;">
+      </div>
+    </div>
+
+    <div class="content">
+      <h2 class="section-title">Our Location</h2>
+      <p><a href="https://www.google.com/maps/place/Masvingo+General+Hospital">https://www.google.com/maps/place/Masvingo+General+Hospital</a></p>
+      <p>Map: Masvingo General Hospital, Masvingo.</p>
+      <div style="background: #f5f9ff; padding: 15px; border-radius: 8px; margin-top: 15px; text-align: center;">
+        <p><strong>Interactive Map Placeholder</strong></p>
+        <p>Map would be embedded here in a real implementation</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 MEME — WEARABLE BIOSENSORS</p>
+    <p style="margin-top: 10px; font-size: 0.9rem;">Innovating Health Monitoring Technology</p>
+  </footer>
+</body>
+</html>
+
